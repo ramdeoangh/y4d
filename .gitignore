@@ -1,0 +1,56 @@
+# CodeIgniter
+application/config/database.php
+application/logs/*.log
+application/cache/*
+!application/cache/index.html
+!application/logs/index.html
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Error logs
+error_log
+*.log
+
+# Uploads (if you want to exclude uploaded files)
+# admin/uploads/*
+# application/uploads/*
+
+# Composer
+/vendor/
+composer.lock
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*.sql
+*.zip
+
+# Analysis reports (optional - remove if you want to track these)
+ERROR_ANALYSIS_REPORT.md
+WIDGETS_VARIABLE_ANALYSIS.md
+
