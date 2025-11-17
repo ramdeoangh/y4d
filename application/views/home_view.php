@@ -194,11 +194,81 @@
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-    </section>      
-    <section class="com-padd com-padd-redu-bot1 pad-bot-red-40 pb-0 pt-75">
+             </div>
+         </div>
+     </div>
+     </section>
+     <!-- Artisan Empanelment Banner -->
+     <section class="artisan-banner-section" style="padding: 10px 0; margin-top: 10px; margin-bottom: 0; overflow: hidden; position: relative;">
+         <div class="container">
+             <div class="row">
+                 <div class="col-md-12">
+                      <div class="artisan-banner" style="background: linear-gradient(135deg, #ef6022 0%, #ff7a4d 100%); text-align: center; color: #fff; font-size: 24px; font-weight: 600; padding: 12px 20px; border-radius: 5px;">
+                          <a href="https://forms.gle/iJvhd78xC6wfP36s7" target="_blank" rel="noopener noreferrer" class="artisan-banner-link" style="color: #fff; text-decoration: none; display: inline-block; padding: 12px 35px; background: rgba(255,255,255,0.2); border-radius: 5px; transition: all 0.3s; position: relative; overflow: hidden; font-size: 24px;">
+                             <i class="fa fa-hand-pointer-o" style="margin-right: 10px;"></i>Click here to fill Artisan Empanelment
+                         </a>
+                     </div>
+                 </div>
+             </div>
+         </div>
+     </section>
+     <style>
+         /* Moving background effect */
+         .artisan-banner-link::before {
+             content: '';
+             position: absolute;
+             top: 0;
+             left: -100%;
+             width: 100%;
+             height: 100%;
+             background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+             animation: shineMove 3s infinite;
+         }
+         
+         @keyframes shineMove {
+             0% {
+                 left: -100%;
+             }
+             100% {
+                 left: 100%;
+             }
+         }
+         
+         /* Gentle floating animation */
+         .artisan-banner {
+             animation: gentleFloat 3s ease-in-out infinite;
+         }
+         
+         @keyframes gentleFloat {
+             0%, 100% {
+                 transform: translateY(0px);
+             }
+             50% {
+                 transform: translateY(-5px);
+             }
+         }
+         
+         .artisan-banner-section {
+             position: relative;
+         }
+         
+         .artisan-banner-link:hover {
+             background: rgba(255,255,255,0.3) !important;
+             transform: scale(1.05);
+             box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+         }
+         
+         @media (max-width: 768px) {
+             .artisan-banner {
+                 font-size: 18px !important;
+             }
+             .artisan-banner-link {
+                 padding: 10px 25px !important;
+                 font-size: 18px !important;
+             }
+         }
+     </style>
+     <section class="com-padd com-padd-redu-bot1 pad-bot-red-40 pb-0 pt-75">
         <div class="container">
             <div class="row">
               <div class="cbp-l-inline" style="background: none;">
